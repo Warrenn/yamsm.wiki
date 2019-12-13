@@ -8,10 +8,4 @@ The state management is based on a [copy-on-write](https://en.wikipedia.org/wiki
 The main feature behind YAMSM is its modularity. As applications grow in scale, a store can get really bloated. To help with that, YAMSM allows you to divide your store into isolated modules. Each module can contain its own state, transforms and asyncs. You can then compose multiple modules into a single store. Module definitions are by default registered under the global namespace, - which allows multiple modules to react to the same transform/action type - or you can isolate your module completely into its own namespace.
 ### Async First Class Citizen
 With YAMSM the invocation of asynchronous processes like the invocation of services are treated as a first class citizens. As part of composing a store definition YAMSM allows for the provisioning of [async functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function). Async functions make application side effects easier to manage,  more efficient to execute and easy to test.
-### Test First Design
-Priority one of YAMSM is to be as easy to test as possible. 
-- factory 
-- modules are light weight
-
 ### Tell Don't Ask
-### Clear Seperation Of Concerns
