@@ -1,4 +1,4 @@
-- [[Installation|Installation.md]]
+- [[Installation|Installation]]
 - [Getting Started](https://TODO)
 - Core Concepts
   - [Store](https://TODO)
