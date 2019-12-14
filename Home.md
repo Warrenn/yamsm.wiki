@@ -9,4 +9,5 @@ The main feature behind YAMSM is its modularity. As applications grow in scale, 
 ## Async First Class Citizen
 With YAMSM the invocation of asynchronous processes like the invocation of services are treated as a first class citizens. As part of composing a store definition YAMSM allows for the provisioning of [async functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function). Async functions make application side effects easier to manage,  more efficient to execute and easy to test.
 ## Tell, Don't Ask
-UI frameworks can differ quite widly in how they deal with the change of state, consequently state management can very quickly become overly complicated in trying to deal with the differing nuances between them. YAMSM adopts a [Tell, Don't Ask](https://pragprog.com/articles/tell-dont-ask) principle where the expectation is rather than then
+UI frameworks can differ quite widly in how they deal with the change of state, consequently state management can very quickly become overly complicated and fragile. Rather then dealing with the nuances between frameworks YAMSM adopts a [Tell, Don't Ask](https://pragprog.com/articles/tell-dont-ask). 
+> endeavor to tell objects what you want them to do; do not ask them questions about their state, make a decision, and then tell them what to do.
