@@ -24,7 +24,7 @@
   - [React](https://TODO)
   - [Vue](https://TODO)
   - [Svelte](https://TODO)
-- Enhancers
+- Additional Libraries
   - [Redux](https://TODO)
   - [GraphQL](https://TODO)
   - [Angular](https://TODO)
