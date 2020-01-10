@@ -23,17 +23,14 @@ With YAMSM application side effects (i.e. asynchronous things like data fetching
 UI frameworks can differ quite widly in how they deal with the change of state, consequently state management can very quickly become overly complicated and fragile. Rather then dealing with the nuances between frameworks YAMSM adopts a [Tell, Don't Ask](https://pragprog.com/articles/tell-dont-ask) principle where the [Store](Store) exposes a [Watch](Store#watch) callback that will fire when the state changes, this gives a robust and predictible approach that any UI framework can adopt.
 ## Reusability and Extensibility Features
 The first design principle behind YAMSM was to focus on how the framework was intended to be used. YAMSM then attempts to provide features that maximise for reuse, extensibility and modularity.
- - ### Service Injection
-    
- - ### Config
-    
-
- - ### Error Handling
+ - ### [Service Injection](Factory)
+    YAMSM provides a feature that allows different implementations of services to be injected into modules making it easy to test and debug modules.
+ - ### [Config](Config)
+    To make modules easily portable in different environments YAMSM provides a feature that allows config values to be supplied to the services before startup.
+ - ### [Error Handling](ErrorHandler)
+    To ensure the stability and to assit with debugging YAMSM has a default errorhandler that can be overriden in the store builder.
  - ### Middleware
-   - ### Transforms
-   - ### Asyncs
-
-
-
-
-first and as a result YAMSM was built to allow for maximum re-use of modules. YAMSM has built in a config directive allowing users of modules to define the values for different environments. build in dependency injection to help mock test services built in error handler 
+   - ### [Transforms](TransformWrap)
+    YAMSM provides an extension point that allows for the intercepting of [Actions](Action) between the [Dispatch](Store#dispatch) of an Action and before the [Transform](Transforms) functions execute. Facilitating a composable chain of responsibility.
+   - ### [Asyncs](Middleware)
+    YAMSM provides an extension point that allows for the intercepting of [Actions](Action) between the [Dispatch](Store#dispatch) of an Action and before the [Async](Asyncs) functions execute. Facilitating a composable chain of responsibility.
