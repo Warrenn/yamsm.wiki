@@ -94,5 +94,3 @@ export class CustomComponent {
 }
 ```
 In this example we are using a [Stencijs Component](https://stenciljs.com/docs/component). First the store is imported from the store builder created earlier. With the store instance we can [Watch](https://github.com/Warrenn/yamsm/wiki/Store#watch) for changes to the state. The watch requires a callback function which is fired whenenver the state is changed passing in the new state of the store at the time of change. The return value of a watch is an unsubscribe function that is used when the component does its clean up to deregister the watch callback from the store and to stop listening for any further state changes. To initiate the "FETCH" workflow we define earlier in our [Builder](https://github.com/Warrenn/yamsm/wiki/Builder) we create a fetch function and call [Dispatch](https://github.com/Warrenn/yamsm/wiki/Store#dispatch) on our store instance to dispatch the "FETCH" action. When the state of the store is changed the watch callback will fire with the updated state consequently updating the state of the component.
-## YAMSM State Management Lifecycle
-![Lifecycle](StateFlow.png)

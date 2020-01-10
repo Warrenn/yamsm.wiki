@@ -29,8 +29,5 @@ The first design principle behind YAMSM was to focus on how the framework was in
     To make modules easily portable in different environments YAMSM provides a feature that allows config values to be supplied to the services before startup.
  - ### [Error Handling](ErrorHandler)
     To ensure the stability and to assit with debugging YAMSM has a default errorhandler that can be overriden in the store builder.
- - ### Middleware
-   - ### [Transforms](TransformWrap)
-    YAMSM provides an extension point that allows for the intercepting of [Actions](Action) between the [Dispatch](Store#dispatch) of an Action and before the [Transform](Transforms) functions execute. Facilitating a composable chain of responsibility.
-   - ### [Asyncs](Middleware)
-    YAMSM provides an extension point that allows for the intercepting of [Actions](Action) between the [Dispatch](Store#dispatch) of an Action and before the [Async](Asyncs) functions execute. Facilitating a composable chain of responsibility.
+ - ### [Middleware](Middleware)
+    YAMSM provides extension points that allow for the intercepting of [Actions](Action) between the [Dispatch](Store#dispatch) of an Action and before the [Transform](Transform) or [Async](Async) functions execute. Facilitating a composable chain of responsibility.

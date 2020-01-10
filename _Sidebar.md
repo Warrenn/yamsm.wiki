@@ -9,7 +9,6 @@
   - [[Async|Async]]
 - Behavioural Extensions
   - [[Modules|Module]]
-  - [[Transform Wrap|TransformWrap]]
   - [[Middleware|Middleware]]
   - [[Error Handler|ErrorHandler]]
   - [[Factory|Factory]]
