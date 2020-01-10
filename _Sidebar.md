@@ -1,11 +1,10 @@
-- [[Installation|Installation]]
 - [[Getting Started|GettingStarted]]
 - Core Concepts
   - [[Store|Store]]
   - [[State|State]]
   - [[Action|Action]]
   - [[Transform|Transforms]]
-  - [[Async|Async]]
+  - [[Async|Asyncs]]
 - Behavioural Extensions
   - [[Modules|Modules]]
   - [[Transform Wrap|TransformWrap]]
