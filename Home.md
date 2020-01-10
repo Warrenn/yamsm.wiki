@@ -1,7 +1,7 @@
 # Introduction
-YAMSM is a modular state management framework. YAMSM attempts to reduce the boilerplate that plague state management frameworks by adopting an API first design approach. YAMSM is built to be framework agnostic and as light as possible. 
+YAMSM is a modular state management framework. YAMSM attempts to reduce the boilerplate that plague state management frameworks by adopting an API first design approach. YAMSM is built to be framework agnostic and as light as possible. [Click here](GettingStarted) to get started.
 # Features and Principles
-YAMSM keeps to the same core principles of most state management frameworks
+YAMSM keeps to the same core principles of most state management frameworks. [Click here](Introduction) for a quick introduction.
 - Single source of truth
   
   The state of your application is stored in an object tree within a single store.

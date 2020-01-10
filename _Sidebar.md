@@ -1,12 +1,14 @@
 - [[Getting Started|GettingStarted]]
+- [[Introduction|Introduction]]
 - Core Concepts
+  - [[Builder|Builder]]
   - [[Store|Store]]
   - [[State|State]]
   - [[Action|Action]]
-  - [[Transform|Transforms]]
-  - [[Async|Asyncs]]
+  - [[Transform|Transform]]
+  - [[Async|Async]]
 - Behavioural Extensions
-  - [[Modules|Modules]]
+  - [[Modules|Module]]
   - [[Transform Wrap|TransformWrap]]
   - [[Middleware|Middleware]]
   - [[Error Handler|ErrorHandler]]
@@ -14,18 +16,5 @@
   - [[Initial State|InitialState]]
   - [[Config|Config]]
 - Guides
-  - [[Modules|Modules]]
+  - [[Module|ModuleGuide]]
   - [[Unit Tests|UnitTests]]
-  - [[WebSockets|WebSockets]]
-  - [[GraphQL|GraphQL]]
-- Integration
-  - [[Angular|AngularIntegration]]
-  - [[React|ReactIntegration]]
-  - [[Vue|VueIntegration]]
-  - [[Svelte|SvelteIntegration]]
-- Additional Libraries
-  - [[Redux|ReduxLib]]
-  - [[GraphQL|GraphQLLib]]
-  - [[Angular|AngularLib]]
-  - [[React Hooks|ReactHooksLib]]
-  - [[Rx|RxLib]]
