@@ -1,3 +1,4 @@
+- [[Home|Home]]
 - [[Getting Started|GettingStarted]]
 - [[Introduction|Introduction]]
 - Core Concepts
@@ -7,7 +8,7 @@
   - [[Action|Action]]
   - [[Transform|Transform]]
   - [[Async|Async]]
-- Behavioural Extensions
+- Extensions
   - [[Modules|Module]]
   - [[Middleware|Middleware]]
   - [[Error Handler|ErrorHandler]]
