@@ -1,0 +1,1 @@
+The initial state of the store before any Actions

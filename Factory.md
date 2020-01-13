@@ -1,0 +1,1 @@
+allows for dependecy injection making it easer to test and supply mock frameworks.
