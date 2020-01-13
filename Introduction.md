@@ -26,6 +26,8 @@ By defining and separating the concepts involved in state management and enforci
 
 ![Lifecycle](StateFlow.png)
 
+A Component will dispatch an Action which will first go through the middleware components before going through all the transform functions. The transform functions update the store. If there are any async functions that need to be called for an action those are fired as well in a fire and forget manner. When the store is finally updated the watch event is triggered and all callbacks listening to watch event are then fired. It's in the watch callback that the component gets the opportunity to update it's state.
+
 [^1]: YAMSM is based of Redux, this was taken from [Redux](https://redux.js.org/introduction/motivation)
 
 [^2]: Generalized from [Redux](https://redux.js.org/introduction/three-principles)
